@@ -1,11 +1,12 @@
 # Front-end Designs:
 
 **Login and Registration:**
-![image](https://github.com/user-attachments/assets/993d6866-e67a-4600-b87a-89c585ab9cfc)
+
+![image](https://github.com/user-attachments/assets/2627a916-92b6-44a4-84ed-7ed6a138b002)
 
 **Security Screen:**
-![image](https://github.com/user-attachments/assets/0434cd64-57ef-4205-b0e5-d65065771e64)
 
+![image](https://github.com/user-attachments/assets/c5ad30e6-0264-4568-b6bd-a9b09d1be387)
 
 # Front-end Requirements
 
