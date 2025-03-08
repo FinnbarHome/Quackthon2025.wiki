@@ -9,3 +9,4 @@
 * The transmission between the phone and RFID scanner will be secured.
 
 ## Usability:
+* The RFID scan should be quick and seamless on the phone.
