@@ -6,5 +6,6 @@
 * Either Biometrics or PIN as a fallback.
 
 ## Security:
+* The transmission between the phone and RFID scanner will be secured.
 
 ## Usability:
