@@ -1,3 +1,6 @@
+# Front-end Designs:
+![image](https://github.com/user-attachments/assets/f3a1fbe8-3af0-4add-ad0e-c61f1b55ec6d)
+
 # Front-end Requirements
 
 ## Functionality
